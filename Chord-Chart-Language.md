@@ -132,33 +132,33 @@ Here is an example of this JSON representation using the markdown representation
 [
   {
     c1: [
-      { index: 4, voice: 'c1', content: Chord('G') },
-      { index: 12, voice: 'c1', content: Chord('F') },
-      { index: 20, voice: 'c1', content: Chord('Am') },
-      { index: 29, voice: 'c1', content: Chord('G') },
-      { index: 40, voice: 'c1', content: Chord('F') },
-      { index: 47, voice: 'c1', content: Chord('C') },
+      { index: 4, content: Chord('G') },
+      { index: 12, content: Chord('F') },
+      { index: 20, content: Chord('Am') },
+      { index: 29, content: Chord('G') },
+      { index: 40, content: Chord('F') },
+      { index: 47, content: Chord('C') },
     ],
     c2: [
-      { index: 4, voice: 'c2', content: Chord('C') },
-      { index: 12, voice: 'c2', content: Chord('D') },
-      { index: 20, voice: 'c2', content: Chord('Cm') },
-      { index: 29, voice: 'c2', content: Chord('F') },
-      { index: 40, voice: 'c2', content: Chord('G') },
-      { index: 47, voice: 'c2', content: Chord('B') },
+      { index: 4, content: Chord('C') },
+      { index: 12, content: Chord('D') },
+      { index: 20, content: Chord('Cm') },
+      { index: 29, content: Chord('F') },
+      { index: 40, content: Chord('G') },
+      { index: 47, content: Chord('B') },
     ],
     l1: [
-      { index: 0, voice: 'l1', content: 'The' },
-      { index: 4, voice: 'l1', content: 'longest' },
-      { index: 12, voice: 'l1', content: 'word' },
-      { index: 17, voice: 'l1', content: 'is' },
-      { index: 20, voice: 'l1', content: 'supercalifragilisticexpialidocious' },
+      { index: 0, content: 'The' },
+      { index: 4, content: 'longest' },
+      { index: 12, content: 'word' },
+      { index: 17, content: 'is' },
+      { index: 20, content: 'supercalifragilisticexpialidocious' },
     ],
     l1: [
-      { index: 40, voice: 'l2', content: 'supercalifragilisticexpialidocious' },
+      { index: 40, content: 'supercalifragilisticexpialidocious' },
     ],
     a1: [
-      { index: 4, voice: 'a1', content: 'crash!' },
+      { index: 4, content: 'crash!' },
     ]
   },
   ... // any additional verses would follow
